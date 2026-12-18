@@ -9,7 +9,7 @@ description = "Email reply body generator for HTML and text in Python"
 readme = "README.md"
 license = "LGPL-3.0-or-later"
 license-files = ["COPYING", "COPYING.LESSER"]
-requires-python = ">=3.11"
+requires-python = ">=3.11.6"
 authors = [{ name = "Stephen Kent", email = "smkent@smkent.net" }]
 classifiers = [
   "Development Status :: 3 - Alpha",
