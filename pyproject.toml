@@ -9,7 +9,7 @@ description = "Email reply body generator for HTML and text in Python"
 readme = "README.md"
 license = "LGPL-3.0-or-later"
 license-files = ["COPYING", "COPYING.LESSER"]
-requires-python = ">=3.11"
+requires-python = ">=3.11.6"
 authors = [{ name = "Stephen Kent", email = "smkent@smkent.net" }]
 classifiers = [
   "Development Status :: 3 - Alpha",
@@ -48,7 +48,7 @@ dev = [
   "pytest-xdist>=3",
   "pytest>=9,<9.2",
   "ruff>=0.17",
-  "syrupy>=5",
+  "syrupy>=7",
   "ty>=0.0.84",
 ]
 docs = ["mkdocstrings[python]>=1", "zensical>=0.1"]
@@ -58,7 +58,7 @@ commit = false
 tag = true
 tag_name = "v{new_version}"
 tag_message = ""
-push = true
+push_tag = true
 
 [tool.hatch.build.targets.sdist]
 include = ["/replyowl", "/tests", "*.md", "COPYING", "COPYING.LESSER"]
@@ -134,6 +134,7 @@ cache-keys = [
   { git = { commit = true, tags = true } },
 ]
 default-groups = ["dev", "docs"]
+exclude-newer = "P1W"
 
 [tool.uv-dynamic-versioning]
 pattern = "default-unprefixed"
